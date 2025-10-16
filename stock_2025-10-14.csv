@@ -1,0 +1,6 @@
+item_id,sku,item_name,location,stock_on_hand
+11,BEV-004,Coke,Housekeeping,-30.0
+11,BEV-004,Coke,Kitchen,50.0
+7,F-001,Fita,Kitchen,50.0
+5,FO-002,lami kaaayu,Kitchen,150.0
+5,FO-002,lami kaaayu,Main Store,-50.0
